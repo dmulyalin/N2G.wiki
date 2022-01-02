@@ -8,7 +8,7 @@ This examples shows how to use N2G CLI tool with [cli_l2_data](https://n2g.readt
 data plugin to produce diagram based on network devices show lldp and show cdp neighbors commands output
 for Cisco IOS devices.
 
-<details><summary>GIF - nr.cli demo</summary>
+<details><summary>GIF - N2G cli_l2_data demo</summary>
 <img src="Example-1/n2g_cli_l2_demo.gif">  
 </details>
 
