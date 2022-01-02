@@ -1,0 +1,58 @@
+CORE-1#show cdp neighbors detail
+-------------------------
+Device ID: IBR-7
+Entry address(es): 
+  IP address: 10.33.133.135
+Platform: ISR 1120,  Capabilities: Router Switch
+Interface: GigabitEthernet1/0,  Port ID (outgoing port): GigabitEthernet1/0
+
+
+-------------------------
+Device ID: IBR-5
+Entry address(es): 
+  IP address: 10.33.199.88
+Platform: ASR 902,  Capabilities: Router Switch
+Interface: GigabitEthernet1/3,  Port ID (outgoing port): GigabitEthernet1/0
+
+
+-------------------------
+Device ID: DCR-2
+Entry address(es): 
+  IP address: 10.33.131.227
+Platform: ISR 1120,  Capabilities: Router Switch
+Interface: GigabitEthernet1/4,  Port ID (outgoing port): GigabitEthernet1/0
+
+CORE-1#show lldp neighbors detail
+------------------------------------------------
+Local Intf: GigabitEthernet1/1
+Chassis id: 2cc2.603e.363b
+Port id: GigabitEthernet1/1
+Port Description - not advertised
+System Name: IBR-7
+Time remaining: 95 seconds
+System Capabilities: B, R 
+Enabled Capabilities: B,R
+Management Addresses:
+    IP: 10.33.133.135
+Auto Negotiation - not supported
+Physical media capabilities - not advertised
+Media Attachment Unit type - not advertised
+Vlan ID: - not advertised
+
+
+------------------------------------------------
+Local Intf: GigabitEthernet1/2
+Chassis id: 2cc2.603e.363b
+Port id: GigabitEthernet1/0
+Port Description - not advertised
+System Name: ACCSW-9
+Time remaining: 95 seconds
+System Capabilities: B, R 
+Enabled Capabilities: B,R
+Management Addresses:
+    IP: 10.33.244.102
+Auto Negotiation - not supported
+Physical media capabilities - not advertised
+Media Attachment Unit type - not advertised
+Vlan ID: - not advertised
+

@@ -1,0 +1,76 @@
+DCR-4#show cdp neighbors detail
+-------------------------
+Device ID: IBR-7
+Entry address(es): 
+  IP address: 10.33.133.135
+Platform: ISR 1120,  Capabilities: Router Switch
+Interface: GigabitEthernet1/3,  Port ID (outgoing port): GigabitEthernet1/3
+
+DCR-4#show lldp neighbors detail
+------------------------------------------------
+Local Intf: GigabitEthernet1/0
+Chassis id: 2cc2.603e.363b
+Port id: GigabitEthernet1/1
+Port Description - not advertised
+System Name: DCR-2
+Time remaining: 95 seconds
+System Capabilities: B, R 
+Enabled Capabilities: B,R
+Management Addresses:
+    IP: 10.33.131.227
+Auto Negotiation - not supported
+Physical media capabilities - not advertised
+Media Attachment Unit type - not advertised
+Vlan ID: - not advertised
+
+
+------------------------------------------------
+Local Intf: GigabitEthernet1/1
+Chassis id: 2cc2.603e.363b
+Port id: GigabitEthernet1/2
+Port Description - not advertised
+System Name: ABR-8
+Time remaining: 95 seconds
+System Capabilities: B, R 
+Enabled Capabilities: B,R
+Management Addresses:
+    IP: 10.33.75.202
+Auto Negotiation - not supported
+Physical media capabilities - not advertised
+Media Attachment Unit type - not advertised
+Vlan ID: - not advertised
+
+
+------------------------------------------------
+Local Intf: GigabitEthernet1/2
+Chassis id: 2cc2.603e.363b
+Port id: GigabitEthernet1/1
+Port Description - not advertised
+System Name: CORE-6
+Time remaining: 95 seconds
+System Capabilities: B, R 
+Enabled Capabilities: B,R
+Management Addresses:
+    IP: 10.33.219.84
+Auto Negotiation - not supported
+Physical media capabilities - not advertised
+Media Attachment Unit type - not advertised
+Vlan ID: - not advertised
+
+
+------------------------------------------------
+Local Intf: GigabitEthernet1/4
+Chassis id: 2cc2.603e.363b
+Port id: GigabitEthernet1/2
+Port Description - not advertised
+System Name: ACCSW-9
+Time remaining: 95 seconds
+System Capabilities: B, R 
+Enabled Capabilities: B,R
+Management Addresses:
+    IP: 10.33.244.102
+Auto Negotiation - not supported
+Physical media capabilities - not advertised
+Media Attachment Unit type - not advertised
+Vlan ID: - not advertised
+

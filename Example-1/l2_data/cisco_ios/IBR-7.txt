@@ -1,0 +1,58 @@
+IBR-7#show cdp neighbors detail
+-------------------------
+Device ID: CORE-1
+Entry address(es): 
+  IP address: 10.33.142.85
+Platform: ISR 1120,  Capabilities: Router Switch
+Interface: GigabitEthernet1/0,  Port ID (outgoing port): GigabitEthernet1/0
+
+
+-------------------------
+Device ID: ACCSW-3
+Entry address(es): 
+  IP address: 10.33.130.253
+Platform: ISR 927,  Capabilities: Router Switch
+Interface: GigabitEthernet1/2,  Port ID (outgoing port): GigabitEthernet1/3
+
+
+-------------------------
+Device ID: DCR-4
+Entry address(es): 
+  IP address: 10.33.103.220
+Platform: ISR 1120,  Capabilities: Router Switch
+Interface: GigabitEthernet1/3,  Port ID (outgoing port): GigabitEthernet1/3
+
+IBR-7#show lldp neighbors detail
+------------------------------------------------
+Local Intf: GigabitEthernet1/1
+Chassis id: 2cc2.603e.363b
+Port id: GigabitEthernet1/1
+Port Description - not advertised
+System Name: CORE-1
+Time remaining: 95 seconds
+System Capabilities: B, R 
+Enabled Capabilities: B,R
+Management Addresses:
+    IP: 10.33.142.85
+Auto Negotiation - not supported
+Physical media capabilities - not advertised
+Media Attachment Unit type - not advertised
+Vlan ID: - not advertised
+
+
+------------------------------------------------
+Local Intf: GigabitEthernet1/4
+Chassis id: 2cc2.603e.363b
+Port id: GigabitEthernet1/2
+Port Description - not advertised
+System Name: CORE-6
+Time remaining: 95 seconds
+System Capabilities: B, R 
+Enabled Capabilities: B,R
+Management Addresses:
+    IP: 10.33.219.84
+Auto Negotiation - not supported
+Physical media capabilities - not advertised
+Media Attachment Unit type - not advertised
+Vlan ID: - not advertised
+
