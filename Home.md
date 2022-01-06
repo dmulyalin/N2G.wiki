@@ -48,3 +48,31 @@ show run
 show interface
 ```
 </details>
+
+
+## Example-3: Using N2G CLI tool to generate and view CDP&LLDP 3D diagram
+
+This examples shows how to use N2G CLI tool with [cli_l2_data](https://n2g.readthedocs.io/en/latest/data_plugins/cli_l2_data.html) 
+data plugin and v3d diagram plugin to generate and view 3D network diagram that contains 100 nodes.
+
+<details><summary>GIF - N2G cli_l2_data V3D demo</summary>
+<img src="Example-3 - n2g_cli_l2_demo_v3d_100nodes/n2g_cli_l2_demo_v3d_100nodes.gif">  
+</details>
+
+<details><summary>Commands used in demonstration</summary>
+
+```
+n2g -d ./l2_data -L2 -m v3d --run
+```
+</details>
+
+<details><summary>Commands collected from devices</summary>
+
+```
+Cisco IOS:
+
+show cdp neighbors detail 
+show lldp nei det
+```
+</details>
+
